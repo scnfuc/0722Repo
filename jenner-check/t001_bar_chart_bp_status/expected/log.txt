@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA HEARTCT
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote HEARTCT (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=WORK.HEARTCT
+
+NOTE: Read 10 rows from WORK.HEARTCT.
+NOTE: Wrote WORK.SORTTempTableSorted (10 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: AXIS1 statement processed.
+NOTE: AXIS2 statement processed.
+NOTE: Option TITLE changed to 条形图.
+NOTE: PROC GCHART data=WORK.SORTTempTableSorted
+
+NOTE: ODS plot written: gchart_vbar_by1.spec.json
+NOTE: ODS plot written: gchart_vbar_by2.spec.json

@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-17T16:42:00Z",
+  "_captured_run_id": "r_bar_smoking_group",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: View WORK.SORTTempTableSorted created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC GCHART data=WORK.SORTTempTableSorted",
+    "NOTE: ODS plot written: gchart_vbar.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
