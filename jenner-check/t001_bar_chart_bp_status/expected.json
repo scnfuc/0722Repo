@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T16:40:00Z",
+  "_captured_run_id": "r_bfe6302715544e99afa47ea909c16587",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT data=WORK.HEARTCT",
+    "NOTE: Wrote WORK.SORTTempTableSorted (10 rows, 3 columns).",
+    "NOTE: PROC GCHART data=WORK.SORTTempTableSorted",
+    "NOTE: ODS plot written: gchart_vbar_by1.spec.json",
+    "NOTE: ODS plot written: gchart_vbar_by2.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
